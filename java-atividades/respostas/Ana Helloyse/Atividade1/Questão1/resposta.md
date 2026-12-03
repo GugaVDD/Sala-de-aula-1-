@@ -1,1 +1,0 @@
-A classe foi implementada conforme solicitada pela professora, com os atributos: Titular, numeroconta e Saldo e, com os seguintes métodos: depositar(), sacar() e exibirSaldo(). Sendo assim, o main foi adicionado dentro da própria classe ContaBancaria, como método main, sem precisar de outro arquivo.
