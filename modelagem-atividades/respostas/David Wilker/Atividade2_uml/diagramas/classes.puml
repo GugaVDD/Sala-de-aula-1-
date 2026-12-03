@@ -1,4 +1,4 @@
-@startuml diagrama
+@startuml classes
 skinparam classAttributeIconSize 0
 class Livro {
     - titulo: String
