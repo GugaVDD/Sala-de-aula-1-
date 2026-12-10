@@ -1,23 +1,15 @@
 public class Main {
     public static void main(String[] args) {
-        Produto p1 = new Produto();
-        Produto p2 = new Produto();
+        Produto produto1 = new Produto("Caderno", 25.0, 20);
+        Produto produto2 = new Produto("Caneta", 3.5, 50);
 
-        p1.nome = "Mouse";
-        p1.preco = 50;
-        p1.quantidade = 10;
+        produto1.adicionarEstoque(10);
+        produto1.retirarEstoque(5);
 
-        p2.nome = "Teclado";
-        p2.preco = 100;
-        p2.quantidade = 5;
+        produto2.adicionarEstoque(20);
+        produto2.retirarEstoque(15);
 
-        p1.retirarEstoque(5);
-        p1.retirarEstoque(3);
-
-        p2.retirarEstoque(10);
-        p2.retirarEstoque(2);
-
-        p1.mostrarEstoque();
-        p2.mostrarEstoque();
+        produto1.mostrarEstoque();
+        produto2.mostrarEstoque();
     }
 }

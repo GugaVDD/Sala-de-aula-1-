@@ -1,20 +1,14 @@
 public class Main {
     public static void main(String[] args) {
-        ArCondicionado ar = new ArCondicionado();
+        ArCondicionado ar = new ArCondicionado("Samsung", 22);
 
-        ar.marca = "LG";
-        ar.temperatura = 22;
-
+        ar.exibirInformacoes();
         ar.ligar();
-
         ar.aumentarTemperatura();
         ar.aumentarTemperatura();
-
         ar.diminuirTemperatura();
-
-        System.out.println("Marca: " + ar.marca);
-        System.out.println("Temperatura: " + ar.temperatura + " graus");
-
+        ar.exibirInformacoes();
         ar.desligar();
+        ar.exibirInformacoes();
     }
 }

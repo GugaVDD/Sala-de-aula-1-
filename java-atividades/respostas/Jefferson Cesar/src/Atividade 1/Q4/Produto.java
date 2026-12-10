@@ -1,40 +1,28 @@
-public class Produto  {
-    String nome;
-    double preco;
-    int quantidade;
+public class Produto {
+    private String nome;
+    private double preco;
+    private int quantidade;
 
-    Produto(int quantidade, double preco, String nome) {
+    public Produto(String nome, double preco, int quantidade) {
         this.nome = nome;
         this.preco = preco;
         this.quantidade = quantidade;
     }
 
-    public Produto() {
-        //TODO Auto-generated constructor stub
-    }
-
-    double calcularValorEstoque() {
+    public double calcularValorEstoque() {
         return preco * quantidade;
     }
 
-    void aplicarDesconto(double percentual) {
-        preco -= preco * percentual / 100;
+    public void aplicarDesconto(double percentual) {
+        if (percentual >= 0 && percentual <= 100) {
+            preco -= preco * percentual / 100;
+        } else {
+            System.out.println("Percentual de desconto invalido.");
+        }
     }
 
-    void exibirProduto() {
-        System.out.println("Nome: " + nome);
-        System.out.println("Preco: R$ " + preco);
-        System.out.println("Quantidade: " + quantidade);
-        System.out.println("Estoque: R$ " + calcularValorEstoque());
-    }
-
-    public void retirarEstoque(int i) {
-        // TODO Auto-generated method stub
-        throw new UnsupportedOperationException("Unimplemented method 'retirarEstoque'");
-    }
-
-    public void mostrarEstoque() {
-        // TODO Auto-generated method stub
-        throw new UnsupportedOperationException("Unimplemented method 'mostrarEstoque'");
+    public void exibirProduto() {
+        System.out.printf("Produto: %s%nPreco: R$ %.2f%nQuantidade: %d%nValor em estoque: R$ %.2f%n%n",
+                nome, preco, quantidade, calcularValorEstoque());
     }
 }

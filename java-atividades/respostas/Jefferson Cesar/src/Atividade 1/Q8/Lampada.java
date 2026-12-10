@@ -1,24 +1,26 @@
 public class Lampada {
-    String cor;
-    int potencia;
-    boolean ligada;
+    private String cor;
+    private int potencia;
+    private boolean ligada;
 
-    void ligar() {
+    public Lampada(String cor, int potencia, boolean ligada) {
+        this.cor = cor;
+        this.potencia = potencia;
+        this.ligada = ligada;
+    }
+
+    public void ligar() {
         ligada = true;
     }
 
-    void desligar() {
+    public void desligar() {
         ligada = false;
     }
 
-    void mostrarEstado() {
+    public void mostrarEstado() {
         System.out.println("Cor: " + cor);
-        System.out.println("Potencia: " + potencia + "W");
-
-        if (ligada) {
-            System.out.println("Lampada ligada");
-        } else {
-            System.out.println("Lampada desligada");
-        }
+        System.out.println("Potencia: " + potencia + " W");
+        System.out.println("Estado: " + (ligada ? "Ligada" : "Desligada"));
+        System.out.println();
     }
 }

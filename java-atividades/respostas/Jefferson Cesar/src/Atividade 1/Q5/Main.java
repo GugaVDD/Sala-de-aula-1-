@@ -1,22 +1,18 @@
 public class Main {
     public static void main(String[] args) {
-        Celular c1 = new Celular();
-        Celular c2 = new Celular();
+        Celular celular1 = new Celular("Samsung", "Galaxy A54", 35);
+        Celular celular2 = new Celular("Motorola", "Moto G", 60);
 
-        c1.marca = "Samsung";
-        c1.modelo = "A54";
-        c1.bateria = 40;
+        celular1.exibirInformacoes();
+        celular1.ligar();
+        celular1.carregarBateria();
+        celular1.exibirInformacoes();
 
-        c2.marca = "Xiaomi";
-        c2.modelo = "Redmi 10";
-        c2.bateria = 60;
+        System.out.println();
 
-        c1.ligar();
-        c1.carregarBateria();
-        c1.exibirInformacoes();
-
-        c2.ligar();
-        c2.carregarBateria();
-        c2.exibirInformacoes();
+        celular2.exibirInformacoes();
+        celular2.ligar();
+        celular2.carregarBateria();
+        celular2.exibirInformacoes();
     }
 }

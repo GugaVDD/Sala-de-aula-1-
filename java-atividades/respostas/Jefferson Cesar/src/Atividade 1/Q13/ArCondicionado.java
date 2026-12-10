@@ -1,27 +1,43 @@
 public class ArCondicionado {
-    String marca;
-    int temperatura;
-    boolean ligado;
+    private String marca;
+    private int temperatura;
+    private boolean ligado;
 
-    void ligar() {
+    public ArCondicionado(String marca, int temperatura) {
+        this.marca = marca;
+        this.temperatura = Math.max(16, Math.min(30, temperatura));
+        this.ligado = false;
+    }
+
+    public void ligar() {
         ligado = true;
-        System.out.println("Ar condicionado ligado!");
+        System.out.println("Ar-condicionado ligado.");
     }
 
-    void desligar() {
+    public void desligar() {
         ligado = false;
-        System.out.println("Ar condicionado desligado!");
+        System.out.println("Ar-condicionado desligado.");
     }
 
-    void aumentarTemperatura() {
+    public void aumentarTemperatura() {
         if (temperatura < 30) {
             temperatura++;
+        } else {
+            System.out.println("Temperatura maxima: 30 C.");
         }
     }
 
-    void diminuirTemperatura() {
+    public void diminuirTemperatura() {
         if (temperatura > 16) {
             temperatura--;
+        } else {
+            System.out.println("Temperatura minima: 16 C.");
         }
+    }
+
+    public void exibirInformacoes() {
+        System.out.println("Marca: " + marca);
+        System.out.println("Temperatura: " + temperatura + " C");
+        System.out.println("Estado: " + (ligado ? "Ligado" : "Desligado"));
     }
 }

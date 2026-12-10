@@ -1,19 +1,26 @@
 public class Cachorro {
-    String nome;
-    String raca;
-    int idade;
+    private String nome;
+    private String raca;
+    private int idade;
 
-    void latir() {
-        System.out.println(nome + " está latindo!");
+    public Cachorro(String nome, String raca, int idade) {
+        this.nome = nome;
+        this.raca = raca;
+        this.idade = idade;
     }
 
-    void brincar() {
-        System.out.println(nome + " está brincando!");
+    public void latir() {
+        System.out.println(nome + " esta latindo: Au au!");
     }
 
-    void exibirDados() {
+    public void brincar() {
+        System.out.println(nome + " esta brincando.");
+    }
+
+    public void exibirDados() {
         System.out.println("Nome: " + nome);
         System.out.println("Raca: " + raca);
         System.out.println("Idade: " + idade);
+        System.out.println();
     }
 }

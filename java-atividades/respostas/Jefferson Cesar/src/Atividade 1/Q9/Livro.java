@@ -1,22 +1,39 @@
 public class Livro {
-    String titulo;
-    String autor;
-    int numeroPaginas;
-    boolean aberto;
+    private String titulo;
+    private String autor;
+    private int numeroPaginas;
+    private boolean aberto;
 
-    void abrirLivro() {
-        aberto = true;
-        System.out.println("Livro aberto!");
+    public Livro(String titulo, String autor, int numeroPaginas) {
+        this.titulo = titulo;
+        this.autor = autor;
+        this.numeroPaginas = numeroPaginas;
+        this.aberto = false;
     }
 
-    void fecharLivro() {
-        aberto = false;
-        System.out.println("Livro fechado!");
+    public void abrirLivro() {
+        if (!aberto) {
+            aberto = true;
+            System.out.println(titulo + " foi aberto.");
+        } else {
+            System.out.println(titulo + " ja esta aberto.");
+        }
     }
 
-    void mostrarDetalhes() {
+    public void fecharLivro() {
+        if (aberto) {
+            aberto = false;
+            System.out.println(titulo + " foi fechado.");
+        } else {
+            System.out.println(titulo + " ja esta fechado.");
+        }
+    }
+
+    public void mostrarDetalhes() {
         System.out.println("Titulo: " + titulo);
         System.out.println("Autor: " + autor);
-        System.out.println("Paginas: " + numeroPaginas);
+        System.out.println("Numero de paginas: " + numeroPaginas);
+        System.out.println("Estado: " + (aberto ? "Aberto" : "Fechado"));
+        System.out.println();
     }
 }

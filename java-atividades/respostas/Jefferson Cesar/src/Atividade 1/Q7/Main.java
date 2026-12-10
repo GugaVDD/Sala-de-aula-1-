@@ -1,17 +1,9 @@
 public class Main {
     public static void main(String[] args) {
-        Aluno a1 = new Aluno();
-        Aluno a2 = new Aluno();
+        Aluno aluno1 = new Aluno("Joao", 8.0, 7.5);
+        Aluno aluno2 = new Aluno("Mariana", 5.0, 6.0);
 
-        a1.nome = "João";
-        a1.nota1 = 8;
-        a1.nota2 = 9;
-
-        a2.nome = "Maria";
-        a2.nota1 = 5;
-        a2.nota2 = 6;
-
-        a1.exibirResultado();
-        a2.exibirResultado();
+        aluno1.exibirResultado();
+        aluno2.exibirResultado();
     }
 }

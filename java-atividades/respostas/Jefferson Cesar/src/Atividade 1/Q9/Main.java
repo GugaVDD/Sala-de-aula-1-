@@ -1,31 +1,18 @@
 public class Main {
     public static void main(String[] args) {
-        Livro l1 = new Livro();
-        Livro l2 = new Livro();
-        Livro l3 = new Livro();
+        Livro livro1 = new Livro("Dom Casmurro", "Machado de Assis", 256);
+        Livro livro2 = new Livro("O Hobbit", "J. R. R. Tolkien", 310);
+        Livro livro3 = new Livro("A Revolucao dos Bichos", "George Orwell", 152);
 
-        l1.titulo = "Dom Casmurro";
-        l1.autor = "Machado de Assis";
-        l1.numeroPaginas = 256;
+        livro1.mostrarDetalhes();
+        livro1.abrirLivro();
+        livro1.fecharLivro();
 
-        l2.titulo = "O Pequeno Principe";
-        l2.autor = "Antoine de Saint-Exupery";
-        l2.numeroPaginas = 96;
+        livro2.mostrarDetalhes();
+        livro2.abrirLivro();
 
-        l3.titulo = "Harry Potter";
-        l3.autor = "J.K. Rowling";
-        l3.numeroPaginas = 300;
-
-        l1.mostrarDetalhes();
-        l1.abrirLivro();
-        l1.fecharLivro();
-
-        l2.mostrarDetalhes();
-        l2.abrirLivro();
-        l2.fecharLivro();
-
-        l3.mostrarDetalhes();
-        l3.abrirLivro();
-        l3.fecharLivro();
+        livro3.mostrarDetalhes();
+        livro3.abrirLivro();
+        livro3.mostrarDetalhes();
     }
 }

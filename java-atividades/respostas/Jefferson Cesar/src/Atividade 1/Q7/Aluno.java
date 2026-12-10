@@ -1,21 +1,23 @@
 public class Aluno {
-    String nome;
-    double nota1;
-    double nota2;
-    public int matricula;
-    public String curso;
-    public int idade;
+    private String nome;
+    private double nota1;
+    private double nota2;
 
-    void exibirResultado() {
-        double media = (nota1 + nota2) / 2;
-        System.out.println("Nome: " + nome);
-        System.out.println("Nota 1: " + nota1);
-        System.out.println("Nota 2: " + nota2);
-        System.out.println("Média: " + media);
+    public Aluno(String nome, double nota1, double nota2) {
+        this.nome = nome;
+        this.nota1 = nota1;
+        this.nota2 = nota2;
     }
 
-    public void exibirDados() {
-        // TODO Auto-generated method stub
-        throw new UnsupportedOperationException("Unimplemented method 'exibirDados'");
+    public double calcularMedia() {
+        return (nota1 + nota2) / 2;
+    }
+
+    public void exibirResultado() {
+        double media = calcularMedia();
+        String situacao = media >= 7.0 ? "Aprovado" : "Reprovado";
+
+        System.out.printf("Aluno: %s%nMedia: %.2f%nSituacao: %s%n%n",
+                nome, media, situacao);
     }
 }

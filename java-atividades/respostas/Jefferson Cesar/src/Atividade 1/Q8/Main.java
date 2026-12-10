@@ -1,17 +1,15 @@
 public class Main {
     public static void main(String[] args) {
-        Lampada l1 = new Lampada();
-        Lampada l2 = new Lampada();
+        Lampada lampada1 = new Lampada("Branca", 12, true);
+        Lampada lampada2 = new Lampada("Amarela", 9, false);
 
-        l1.cor = "Branca";
-        l1.potencia = 20;
-        l1.ligar();
+        lampada1.mostrarEstado();
+        lampada2.mostrarEstado();
 
-        l2.cor = "Amarela";
-        l2.potencia = 15;
-        l2.desligar();
+        lampada2.ligar();
+        lampada1.desligar();
 
-        l1.mostrarEstado();
-        l2.mostrarEstado();
+        lampada1.mostrarEstado();
+        lampada2.mostrarEstado();
     }
 }

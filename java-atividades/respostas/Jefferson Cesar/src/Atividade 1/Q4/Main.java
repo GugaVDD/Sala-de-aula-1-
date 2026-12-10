@@ -1,13 +1,12 @@
 public class Main {
     public static void main(String[] args) {
-        Produto p1 = new Produto(10, 50, "Mouse");
-        Produto p2 = new Produto(5, 100, "Teclado");
-        Produto p3 = new Produto(3, 800, "Monitor");
+        Produto produto1 = new Produto("Teclado", 120.0, 10);
+        Produto produto2 = new Produto("Mouse", 60.0, 15);
+        Produto produto3 = new Produto("Monitor", 800.0, 5);
 
-        p1.aplicarDesconto(10);
-
-        p1.exibirProduto();
-        p2.exibirProduto();
-        p3.exibirProduto();
+        produto1.exibirProduto();
+        produto2.aplicarDesconto(10);
+        produto2.exibirProduto();
+        produto3.exibirProduto();
     }
 }
